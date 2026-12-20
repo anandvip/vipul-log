@@ -1,0 +1,405 @@
+<!--
+[2026-12-20] Added the “Key learnings & daily operating system” reference section; distilled process lessons from the attached 30-day mutual-fund study cover and captured the human-led morning workflow.
+Prompt: "some section to have key learnings a place where i can come back to comprehensively. refresh myself, my os is an ongoing process and i am attending everything one at a time every mornoing."
+Context/tools: attached mf-research-cover-2026-12-16.html; Claude morning brief, Gemini interest dispatch, Grokbot research/reporting, engineering compilation and repo publication, Jyotish Choghadiya timing.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edf3ec">
+<title>Choice Maps &amp; Key Learnings | Vipul Anand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#edf3ec; --sheet:#fbfdf9; --ink:#19372f; --muted:#4b6359; --line:#cbd9ce;
+  --pine:#315f4c; --pine-soft:#e1ece3; --gold:#875617; --gold-soft:#f4ead8;
+  --water:#276572; --water-soft:#e1eff0; --white:#fff; --shadow:0 12px 35px rgba(25,55,47,.08),0 2px 7px rgba(25,55,47,.04);
+  --s0:clamp(.96rem,.91rem + .22vw,1.08rem); --s1:clamp(1.14rem,1.04rem + .45vw,1.38rem);
+  --s2:clamp(1.55rem,1.25rem + 1.3vw,2.3rem); --s3:clamp(2.35rem,1.65rem + 3.2vw,4.5rem);
+  --space:clamp(1rem,.78rem + .9vw,1.55rem); --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--s0)/1.65 "Manrope","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+a{color:var(--water);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1120px,calc(100% - 2rem));margin-inline:auto}
+.topbar{padding:1rem 0;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.brand{font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,6.8rem) 0 3.4rem;background:
+ radial-gradient(ellipse at 92% 22%,rgba(49,95,76,.10),transparent 36%),
+ repeating-radial-gradient(ellipse at 86% 35%,transparent 0 31px,rgba(49,95,76,.075) 32px 33px,transparent 34px 61px),var(--paper)}
+.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pine)}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:"Fraunces","Iowan Old Style","Palatino Linotype",serif;font-weight:600;line-height:1.05;letter-spacing:-.035em}
+h1{font-size:var(--s3);max-width:850px;margin:.65rem 0 1rem}
+h2{font-size:var(--s2);margin-bottom:.75rem}
+h3{font-size:var(--s1);line-height:1.3;margin-bottom:.55rem}
+.lede{max-width:68ch;color:var(--muted);font-size:var(--s1);line-height:1.6;margin-bottom:1.3rem}
+.hero-note{max-width:72ch;border-left:4px solid var(--pine);padding:.15rem 0 .15rem 1rem;color:var(--muted)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:clamp(1.5rem,4vw,4rem);align-items:end}
+.compass{background:var(--ink);color:#f3f7f1;border-radius:24px;padding:1.25rem 1.35rem;box-shadow:var(--shadow);position:relative}
+.compass:before{content:"N";position:absolute;right:1.2rem;top:.9rem;color:#b3c9b6;font-size:.72rem;font-weight:800;letter-spacing:.2em}
+.compass .line{display:grid;grid-template-columns:34px 1fr;gap:.8rem;align-items:start;padding:.68rem 0;border-top:1px solid rgba(255,255,255,.15)}
+.compass .line:first-of-type{margin-top:.75rem}
+.pin{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#dbe9db;color:var(--ink);font-size:.78rem;font-weight:800}
+.compass strong{display:block;font-size:.95rem;line-height:1.35}
+.compass small{display:block;color:#c7d6ca;line-height:1.45;margin-top:.22rem}
+section{padding:clamp(2.6rem,5vw,4.8rem) 0}
+.section-head{display:flex;justify-content:space-between;gap:2rem;align-items:end;margin-bottom:1.35rem}
+.section-head p{max-width:58ch;color:var(--muted);margin-bottom:0}
+.level-label{font-size:.75rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.north{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;background:var(--sheet);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.north blockquote{font-family:"Fraunces","Iowan Old Style","Palatino Linotype",serif;font-size:clamp(1.5rem,1.3rem + 1vw,2.1rem);line-height:1.2;margin:0;max-width:28ch}
+.north .tag{max-width:210px;color:var(--muted);font-size:.9rem}
+.portfolio{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1rem}
+.portfolio article{padding:1rem;border-top:3px solid var(--pine);background:rgba(255,255,255,.58);border-radius:0 0 12px 12px}
+.portfolio article:nth-child(2){border-color:var(--water)}.portfolio article:nth-child(3){border-color:var(--gold)}.portfolio article:nth-child(4){border-color:#768b4b}
+.portfolio b{display:block;font-size:.89rem;margin-bottom:.35rem}.portfolio p{font-size:.82rem;color:var(--muted);margin:0;line-height:1.5}
+.hypothesis{margin-top:1rem;padding:.9rem 1rem;background:var(--gold-soft);border-radius:12px;color:#523a1e;font-size:.9rem}
+.filterbar{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.3rem 0 1rem}
+.filterbar button,.reset{font:700 .82rem "Manrope",sans-serif;border:1px solid var(--line);border-radius:99px;background:var(--sheet);color:var(--ink);padding:.58rem .9rem;cursor:pointer;transition:background .18s,transform .18s}
+.filterbar button:hover,.reset:hover{transform:translateY(-1px);background:var(--pine-soft)}
+.filterbar button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:white}
+.map-list{display:grid;gap:1rem}
+.map-card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.map-top{display:grid;grid-template-columns:60px 1fr auto;gap:1rem;align-items:center;padding:1.15rem 1.3rem;border-bottom:1px solid var(--line)}
+.map-num{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-family:"Fraunces",serif;font-size:1.35rem;color:var(--pine);background:var(--pine-soft)}
+.map-top p{color:var(--muted);margin:0;font-size:.9rem}
+.status-chip{white-space:nowrap;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:var(--gold-soft);border-radius:99px;padding:.45rem .7rem}
+.map-content{padding:1.2rem 1.3rem 1.35rem}
+.question{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:.75rem}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;position:relative}
+.branch{position:relative;border:1px solid var(--line);border-radius:14px;padding:1rem;background:#fff;min-height:142px}
+.branch:before{content:"";position:absolute;top:-.76rem;left:1.3rem;width:1px;height:.72rem;background:var(--line)}
+.branch .route{display:inline-block;font-size:.69rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pine);font-weight:800;margin-bottom:.4rem}
+.branch p{font-size:.86rem;color:var(--muted);margin:0;line-height:1.5}
+.branch.recommended{border-color:#91aa92;background:var(--pine-soft)}
+.branch.recommended .route:after{content:" · working direction";font-weight:700;letter-spacing:0;text-transform:none;color:var(--pine)}
+.decision-row{display:grid;grid-template-columns:minmax(210px,.75fr) minmax(260px,1.25fr);gap:1rem;margin-top:1rem;align-items:start;padding-top:1rem;border-top:1px dashed var(--line)}
+label{display:block;font-size:.78rem;font-weight:800;color:var(--muted);margin-bottom:.35rem}
+select,textarea{width:100%;font:500 .9rem/1.5 "Manrope","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);background:white;border:1px solid var(--line);border-radius:10px;padding:.68rem .75rem}
+textarea{min-height:64px;resize:vertical}
+.micro{font-size:.76rem;color:var(--muted);margin:.4rem 0 0}
+.open-gate{margin-top:.9rem;background:var(--water-soft);padding:.85rem 1rem;border-radius:12px;color:#214951;font-size:.86rem}
+.open-gate b{color:var(--ink)}
+.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
+.level{position:relative;background:var(--sheet);border:1px solid var(--line);padding:1.05rem;border-radius:15px}
+.level:not(:last-child):after{content:"→";position:absolute;right:-.75rem;top:1rem;z-index:1;background:var(--paper);color:var(--pine);font-weight:800;padding:0 .2rem}
+.level .mini{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:800}
+.level h3{margin:.35rem 0}.level p{font-size:.84rem;color:var(--muted);margin:0}
+.routine{display:grid;grid-template-columns:1.15fr .85fr;gap:1rem;align-items:stretch}
+.routine-main{background:var(--ink);color:#f3f7f1;border-radius:var(--radius);padding:1.4rem}
+.routine-main p{color:#d1ded3;margin-bottom:.8rem}
+.steps{display:flex;gap:.55rem;flex-wrap:wrap}
+.steps span{border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:.45rem .7rem;font-size:.78rem;font-weight:700}
+.routine-side{background:var(--sheet);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
+.routine-side ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.88rem}
+.routine-side li+li{margin-top:.4rem}
+.guardrails{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.guardrail{border-left:3px solid var(--gold);padding:.2rem .8rem;color:var(--muted);font-size:.87rem}
+.guardrail b{color:var(--ink);display:block;margin-bottom:.25rem}
+
+/* A return surface: compact facts first, deeper learning grouped by use. */
+.learning-intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:1rem;align-items:stretch;margin-bottom:1rem}
+.learning-thesis{background:var(--ink);color:#f3f7f1;padding:1.3rem 1.4rem;border-radius:var(--radius)}
+.learning-thesis .eyebrow{color:#c7d6ca}.learning-thesis p{color:#d1ded3;margin:.55rem 0 0;max-width:62ch}
+.study-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem}
+.study-fact{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.study-fact strong{display:block;font-family:"Fraunces",serif;font-size:1.38rem;line-height:1.1;color:var(--pine)}
+.study-fact span{display:block;font-size:.76rem;color:var(--muted);margin-top:.25rem}
+.learning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.learning-card{background:var(--sheet);border:1px solid var(--line);border-radius:15px;padding:1rem 1.05rem;position:relative;overflow:hidden}
+.learning-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pine)}
+.learning-card:nth-child(3n+2):before{background:var(--water)}
+.learning-card:nth-child(3n):before{background:var(--gold)}
+.learning-card h3{margin:.08rem 0 .45rem;padding-left:.1rem}
+.learning-card p,.learning-card li{font-size:.86rem;color:var(--muted);line-height:1.55}
+.learning-card p:last-child{margin-bottom:0}
+.learning-card ul{margin:.45rem 0 0;padding-left:1.15rem}
+.learning-card li+li{margin-top:.28rem}
+.lesson-kicker{display:block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.32rem}
+.attention-path{display:grid;grid-template-columns:repeat(5,1fr);gap:.55rem;margin:1rem 0}
+.attention-step{background:var(--pine-soft);border:1px solid #c6d9c9;border-radius:12px;padding:.75rem .7rem}
+.attention-step b{display:block;color:var(--ink);font-size:.86rem}
+.attention-step span{display:block;color:var(--muted);font-size:.75rem;line-height:1.4;margin-top:.2rem}
+.os-band{background:var(--water-soft);border:1px solid #bfd8da;border-radius:var(--radius);padding:1.1rem 1.2rem;margin-top:1rem}
+.os-band h3{margin-bottom:.35rem;color:#214951}
+.os-band p{font-size:.88rem;color:#33545a;margin-bottom:.55rem}
+.os-sequence{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center}
+.os-sequence span{background:rgba(255,255,255,.72);border:1px solid #c1d8da;border-radius:99px;padding:.42rem .65rem;font-size:.76rem;font-weight:800;color:#214951}
+.os-sequence i{font-style:normal;color:var(--water);font-weight:800}
+.return-card{margin-top:1rem;background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:1rem 1.1rem;color:#523a1e}
+.return-card h3{margin-bottom:.45rem;color:#523a1e}
+.return-card ul{margin:.35rem 0 0;padding-left:1.15rem}
+.return-card li{font-size:.86rem;line-height:1.55;margin:.25rem 0}
+.provenance-note{margin-top:1rem;background:#fff;border:1px dashed #aabeb1;border-radius:14px;padding:1rem 1.1rem}
+.provenance-note p{font-size:.86rem;color:var(--muted);margin:.35rem 0 .65rem}
+.provenance-note pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f0;border-radius:9px;padding:.8rem;margin:0;font: .78rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink)}
+.source-line{font-size:.75rem;color:var(--muted);margin-top:.8rem}
+@media(max-width:800px){.learning-intro{grid-template-columns:1fr}.attention-path{grid-template-columns:repeat(2,1fr)}.attention-step:last-child{grid-column:1/-1}}
+@media(max-width:560px){.learning-grid{grid-template-columns:1fr}.attention-path{grid-template-columns:1fr}.attention-step:last-child{grid-column:auto}.study-facts{gap:.4rem}}
+@media print{.learning-card,.learning-thesis,.study-fact,.os-band,.return-card,.provenance-note{break-inside:avoid;box-shadow:none}.learning-grid{gap:.45rem}.learning-card{padding:.7rem}.learning-card p,.learning-card li{font-size:8.5pt}}
+
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.82rem}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.no-print{display:initial}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.portfolio{grid-template-columns:repeat(2,1fr)}.branches{grid-template-columns:1fr}.branch{min-height:0}.branch:before{display:none}.levels{grid-template-columns:repeat(2,1fr)}.level:nth-child(2):after{display:none}.routine{grid-template-columns:1fr}.guardrails{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:.5rem}}
+@media(max-width:520px){.wrap{width:min(100% - 1.1rem,1120px)}.topbar .wrap{align-items:flex-start;flex-direction:column;gap:.2rem}.north{grid-template-columns:1fr}.north .tag{max-width:none}.portfolio{grid-template-columns:1fr 1fr}.map-top{grid-template-columns:45px 1fr;gap:.7rem;padding:1rem}.map-num{width:40px;height:40px}.status-chip{grid-column:2;justify-self:start}.map-content{padding:1rem}.decision-row{grid-template-columns:1fr}.levels{grid-template-columns:1fr}.level:after{display:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{
+ @page{size:A4;margin:14mm}
+ body{background:#fff;font-size:10pt;color:#172c25}.wrap{width:100%;max-width:none}.topbar,.filterbar,.no-print{display:none!important}.hero{padding:1cm 0 0;background:#fff}.hero-grid{grid-template-columns:1fr 1fr}.map-card,.north,.compass{box-shadow:none;break-inside:avoid}.map-card{margin-bottom:8px}.map-top{padding:.6rem}.map-content{padding:.65rem}.branch{min-height:0;padding:.6rem}.branch p,.open-gate,.map-top p{font-size:8.5pt}.branches{gap:.4rem}.portfolio{gap:.4rem}.portfolio article{padding:.5rem}.decision-row{display:none}section{padding:1cm 0}.levels{gap:.4rem}.level{padding:.6rem}.routine{break-inside:avoid}
+}
+</style>
+<script type='text/javascript' nonce='hGNPcFSasaQolwUe/csxPQ==' src='https://chat.sakana.ai/WrZaqN1Y9U619o3xY3urrfvDZV98KW2aMwuQIsQv4sRAbSxUzgOLvNswgJzwMK_JE4_aKy0Ko6LvJLx3X0SS9DTZjbEtpVk9GgQv5mCI5i9KFe0laxlB-LGxAXdkzcJdzVUgNpXYOvpz5jEJW3oTwfX5hHW8Jd73jKPBy0ZPZWG2Pkq7nNLOMi2x9pBT_Ds0ad9mCmxDPeqEIAZLSQd5tNkMF6IEtXuQMEk0GY6wC5MnUiH0Oa6bTPFLiLoXL6gGgA1NaMoDe-sbgUvSyCGGWZn3hs-QhV9OXPnors7SiIJZdJ1NXhm3QVSwwJOmyT5z4R2YT3DywaBnQTzqgJxKHCMZSfiisjhWQoQAzbxcD7tzaYkpC-elwfb8VyhP-omShD08u9KgM1KdvLBFKBqKKSDFlwTfYS_g4mbzeoJEILZqMn3oNAKSO9g5fI8589JEFAtR2pTUoP-MK-iMTN3EDSs7mFa9T51EuQTSZKa6XXLRrwDf8TGDT5f2E_15bVUY4v57K6KHZJZ9Y99-3MM3pMKUK1U_oMo76rTLJceBGK8QzHsVBsD80RKbHW7GmkZpELR_1ZOp511s_sM3I5vH1hhz1qqn7m5C7zm2VZ8_KghGRwTRrg'></script></head>
+<body>
+<header class="topbar"><div class="wrap"><div class="brand">Field notes · Choice maps</div><div>Working draft · 20 December 2026 · built from what you’ve shared</div></div></header>
+<main>
+<section class="hero" aria-labelledby="title">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">A living compass, not a verdict</div>
+      <h1 id="title">Choice maps for the road you’re making.</h1>
+      <p class="lede">A way to see the choices inside your interests, notice where your energy is going, and decide what deserves the next season of attention.</p>
+      <p class="hero-note">This map is a working synthesis, not a claim that your direction is settled. “Working direction” marks a useful starting hypothesis; “open gate” marks a decision that still needs facts, reflection or advice.</p>
+    </div>
+    <aside class="compass" aria-label="Your connected roles">
+      <div class="eyebrow" style="color:#c7d6ca">One centre · many expressions</div>
+      <div class="line"><span class="pin">01</span><div><strong>Notice and understand</strong><small>Engineer · observer · learner</small></div></div>
+      <div class="line"><span class="pin">02</span><div><strong>Make something useful</strong><small>Developer · designer · farmer</small></div></div>
+      <div class="line"><span class="pin">03</span><div><strong>Care for what continues</strong><small>Investor · HUF karta · steward</small></div></div>
+    </aside>
+  </div>
+</section>
+
+<section id="north" aria-labelledby="north-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Level 1 · Direction</div><h2 id="north-title">The north star beneath the choices</h2></div><p>Not another role to perform. A common thread that can help you choose among roles.</p></div>
+  <div class="north"><blockquote>Build a steady practice of attention, evidence and stewardship — then use it to care for self, family, land, capital and useful work.</blockquote><div class="tag"><b>Working hypothesis</b><br>Inner clarity is the steering practice. Stewardship is where that clarity gets applied.</div></div>
+  <div class="portfolio" aria-label="How the parts may fit together">
+    <article><b>Steering practice</b><p>Notice · record · ask · test · review. Keep the mind from being pulled by every new possibility.</p></article>
+    <article><b>What you steward</b><p>Family land and capital, including the responsibilities that come with the HUF role.</p></article>
+    <article><b>What can sustain you</b><p>VA Graphics and other proven work can provide a practical base while choices mature.</p></article>
+    <article><b>What you build and test</b><p>Digital tools and farm experiments: useful when bounded by one question and clear evidence.</p></article>
+  </div>
+  <div class="hypothesis"><b>Portfolio-level choice:</b> Put the reflective/evidence system first as the method; protect stewardship and income as the responsibilities; allow only a small number of bounded experiments at once. This is a suggested ordering, not a decision made on your behalf.</div>
+</div>
+</section>
+
+<section id="maps" aria-labelledby="maps-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Level 2 · Domains</div><h2 id="maps-title">Your choice maps by interest</h2></div><p>Each map shows three legitimate paths, a current working direction where one seems useful, and the next question that would make the choice more real.</p></div>
+  <div class="filterbar no-print" role="group" aria-label="Filter choice maps">
+    <button type="button" data-filter="all" aria-pressed="true">All areas</button>
+    <button type="button" data-filter="inner" aria-pressed="false">Inner practice</button>
+    <button type="button" data-filter="land" aria-pressed="false">Land & farming</button>
+    <button type="button" data-filter="capital" aria-pressed="false">Capital & HUF</button>
+    <button type="button" data-filter="work" aria-pressed="false">Work & tools</button>
+    <button type="button" data-filter="learning" aria-pressed="false">Learning</button>
+  </div>
+  <div class="map-list">
+
+  <article class="map-card" data-domain="inner" id="map-inner">
+    <div class="map-top"><span class="map-num">A</span><div><h3>Inner practice, self-understanding & the Gita</h3><p>The effort to turn attention inward, distinguish awareness from passing thought, and translate insight into lived choices.</p></div><span class="status-chip">Steering system</span></div>
+    <div class="map-content"><div class="question">Choice fork · What form should this take?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Practice privately, consistently</h3><p>A short daily witness-and-record practice; use Gita reflections to examine attachment, action and responsibility.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Distil the Gita into a personal guide</h3><p>Keep your own interpretation clear, tie lessons to chapter/verse, and separate quotation, interpretation and personal conviction.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Explore consciousness more deeply</h3><p>Compare philosophical traditions and questions carefully without requiring every practical decision to wait for a final theory.</p></div>
+      </div>
+      <div class="open-gate"><b>Next gate:</b> Does a reflection change how you meet one real situation today? Keep the practice grounded in a specific action, not only abstract certainty.</div>
+      <div class="decision-row"><div><label for="choice-inner">Your current leaning</label><select id="choice-inner" data-save="choice-inner"><option value="">Not chosen yet</option><option>Daily private practice first</option><option>Personal Gita guide</option><option>Deeper comparative study</option><option>Pause and observe</option></select></div><div><label for="note-inner">Evidence / question to carry</label><textarea id="note-inner" data-save="note-inner" placeholder="What will I notice or try before deciding?"></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+
+  <article class="map-card" data-domain="land" id="map-land">
+    <div class="map-top"><span class="map-num">B</span><div><h3>Family land & farming</h3><p>Protect the long-running base, test alternatives with discipline, and keep the intergenerational purpose visible.</p></div><span class="status-chip">High consequence</span></div>
+    <div class="map-content"><div class="question">Choice fork · How should land and effort be used?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Protect the established base</h3><p>Maintain the paddy–wheat foundation while making its costs, returns, water and family role visible.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Run one bounded diversification trial</h3><p>Choose one crop or system only after local water, labour, market, capital and buyer assumptions are checked.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Sell, lease or convert a portion</h3><p>Compare irreversible and reversible options, family consent, legal status, tax treatment and future opportunity cost.</p></div>
+      </div>
+      <div class="open-gate"><b>Open gate:</b> The stated 11-acre, 7-acre and 3-acre figures do not yet reconcile clearly. Verify the survey, title/ownership, use and family understanding before making a land decision.</div>
+      <div class="decision-row"><div><label for="choice-land">Your current leaning</label><select id="choice-land" data-save="choice-land"><option value="">Not chosen yet</option><option>Protect base and measure</option><option>One bounded farm trial</option><option>Compare sale / lease / conversion</option><option>Pause until land facts are verified</option></select></div><div><label for="note-land">Evidence / question to carry</label><textarea id="note-land" data-save="note-land" placeholder="Which fact would most change this choice?"></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+
+  <article class="map-card" data-domain="capital" id="map-capital">
+    <div class="map-top"><span class="map-num">C</span><div><h3>Personal capital, HUF & family stewardship</h3><p>Turn past NCD and mutual-fund learning into a current, documented process—not a frozen recommendation.</p></div><span class="status-chip">Governance first</span></div>
+    <div class="map-content"><div class="question">Choice fork · How will financial decisions be governed?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Write the decision policy</h3><p>Separate personal, HUF and business pools; state goals, liquidity needs, risk limits, review cadence and decision authority.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Research one decision at a time</h3><p>Use current, dated evidence and a written comparison; note what would invalidate the reasoning and when to review.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Bring in professional review</h3><p>Use a CA for tax/structure questions and a SEBI-registered investment adviser for regulated personal investment advice where appropriate.</p></div>
+      </div>
+      <div class="open-gate"><b>Next gate:</b> Draft the rules before choosing products. Refresh old rates and claims; this map is not investment, tax or legal advice.</div>
+      <div class="decision-row"><div><label for="choice-capital">Your current leaning</label><select id="choice-capital" data-save="choice-capital"><option value="">Not chosen yet</option><option>Draft family capital policy</option><option>Review one pending decision</option><option>Arrange professional review</option><option>Pause new commitments</option></select></div><div><label for="note-capital">Evidence / question to carry</label><textarea id="note-capital" data-save="note-capital" placeholder="What must be clarified before acting?"></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+
+  <article class="map-card" data-domain="work" id="map-va">
+    <div class="map-top"><span class="map-num">D</span><div><h3>VA Graphics, livelihood & client work</h3><p>Keep the practical income and relationships visible while deciding whether deeper commercial growth is actually wanted.</p></div><span class="status-chip">Supporting base</span></div>
+    <div class="map-content"><div class="question">Choice fork · What role should client work play?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Strengthen the service base</h3><p>Protect reliable work, client trust and clear scope; track time, margin, repeat requests and energy.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Package one repeatable offer</h3><p>Choose a frequent client need and test a fixed-scope service before building a larger business around it.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Keep it selective</h3><p>Let VA Graphics remain a bounded income stream if land stewardship and inner practice deserve more attention.</p></div>
+      </div>
+      <div class="open-gate"><b>Next gate:</b> Decide from actual client demand and the life you want—not from the assumption that every skill must become a scalable company.</div>
+      <div class="decision-row"><div><label for="choice-va">Your current leaning</label><select id="choice-va" data-save="choice-va"><option value="">Not chosen yet</option><option>Strengthen service base</option><option>Test one packaged offer</option><option>Keep work selective</option><option>Review after collecting client evidence</option></select></div><div><label for="note-va">Evidence / question to carry</label><textarea id="note-va" data-save="note-va" placeholder="Which client signal would justify more focus?"></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+
+  <article class="map-card" data-domain="work" id="map-tools">
+    <div class="map-top"><span class="map-num">E</span><div><h3>Digital tools, engineering & product experiments</h3><p>Use technical ability as a way to observe, clarify and help—not a requirement to turn every tool into a business.</p></div><span class="status-chip">One well at a time</span></div>
+    <div class="map-content"><div class="question">Choice fork · What should the next build be for?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Build the inward-facing tool</h3><p>A simple private journal/choice ledger that supports Notice → Record → Ask → Test → Review across life domains.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Validate one external product</h3><p>Choose one user and recurring problem; test willingness to use/pay before adding features or expanding scope.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Keep prototypes as exploration</h3><p>Continue making small experiments, but name them honestly as learning unless real users and a repeatable use case emerge.</p></div>
+      </div>
+      <div class="open-gate"><b>Next gate:</b> If a build is commercial, who is the specific user and what evidence says the problem repeats? If personal, what weekly decision will it help you see?</div>
+      <div class="decision-row"><div><label for="choice-tools">Your current leaning</label><select id="choice-tools" data-save="choice-tools"><option value="">Not chosen yet</option><option>Private reflection and choice tool</option><option>One customer-validated product</option><option>Exploration without commercial pressure</option><option>Pause new builds</option></select></div><div><label for="note-tools">Evidence / question to carry</label><textarea id="note-tools" data-save="note-tools" placeholder="What is the single question this build should answer?"></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+
+  <article class="map-card" data-domain="learning" id="map-learning">
+    <div class="map-top"><span class="map-num">F</span><div><h3>Learning, research & the next experiment</h3><p>Keep curiosity alive while choosing one question deep enough to yield evidence, rather than opening many unrelated fronts.</p></div><span class="status-chip">Attention budget</span></div>
+    <div class="map-content"><div class="question">Choice fork · How will you choose what to learn next?</div>
+      <div class="branches">
+        <div class="branch recommended"><span class="route">Path 1</span><h3>Choose one seasonal question</h3><p>Let one question connect observation, a small test, a record and a review at the end of a defined period.</p></div>
+        <div class="branch"><span class="route">Path 2</span><h3>Maintain a curiosity shelf</h3><p>Capture promising ideas without acting on all of them; review the shelf at a planned interval.</p></div>
+        <div class="branch"><span class="route">Path 3</span><h3>Deepen an existing study</h3><p>Return to a prior area—farm systems, capital governance, Gita reflection or client work—and improve it with new evidence.</p></div>
+      </div>
+      <div class="open-gate"><b>Next gate:</b> What question would still matter six months from now, and what small observation could start answering it this week?</div>
+      <div class="decision-row"><div><label for="choice-learning">Your current leaning</label><select id="choice-learning" data-save="choice-learning"><option value="">Not chosen yet</option><option>One seasonal question</option><option>Curiosity shelf and scheduled review</option><option>Deepen an existing study</option><option>Pause new research</option></select></div><div><label for="note-learning">Evidence / question to carry</label><textarea id="note-learning" data-save="note-learning" placeholder="Name the one question, and the first observation."></textarea><p class="micro">Saved only in this browser on this device.</p></div></div>
+    </div>
+  </article>
+  </div>
+</div>
+</section>
+
+<section id="levels" aria-labelledby="levels-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Level 3 · Translate into action</div><h2 id="levels-title">From big direction to next move</h2></div><p>Use this four-level zoom whenever a new idea arrives—or an old doubt returns.</p></div>
+  <div class="levels">
+    <article class="level"><div class="mini">Zoom 1</div><h3>Direction</h3><p>Does this serve conscious attention, family stewardship, useful contribution—or a real need to sustain income?</p></article>
+    <article class="level"><div class="mini">Zoom 2</div><h3>Domain</h3><p>Which map does it belong to? If none, capture it on the curiosity shelf rather than immediately opening a new project.</p></article>
+    <article class="level"><div class="mini">Zoom 3</div><h3>Evidence</h3><p>What do you know, what are you assuming, and what small observation could change your mind?</p></article>
+    <article class="level"><div class="mini">Zoom 4</div><h3>Commitment</h3><p>What is the smallest next action, its time/budget boundary, and the date or result that triggers review?</p></article>
+  </div>
+</div>
+</section>
+
+<section id="rhythm" aria-labelledby="rhythm-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Level 4 · Keep your bearings</div><h2 id="rhythm-title">A light review rhythm</h2></div><p>The purpose is not to control every thought. It is to see where attention went and choose its next destination deliberately.</p></div>
+  <div class="routine">
+    <div class="routine-main"><div class="eyebrow" style="color:#c7d6ca">The well-digging loop</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.65rem;margin:.5rem 0">Make the process the well.</h3><p>Use the same small loop for a crop, a capital decision, a client opportunity or an inner question.</p><div class="steps"><span>Notice</span><span>Record</span><span>Ask</span><span>Test</span><span>Review</span></div></div>
+    <div class="routine-side"><h3>Weekly bearings · 10 minutes</h3><ul><li>Where did my attention and energy actually go?</li><li>Which action supported my chosen direction?</li><li>What did the evidence say—not what did I hope it said?</li><li>What will I continue, change, pause or release next week?</li></ul></div>
+  </div>
+</div>
+</section>
+
+<section id="learnings" aria-labelledby="learnings-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Level 5 · Recollection</div><h2 id="learnings-title">Key learnings &amp; the operating system in progress</h2></div><p>A return point for the ideas worth carrying forward. Not every daily input deserves permanent attention; keep the durable lesson, its evidence and its next use.</p></div>
+
+  <div class="learning-intro">
+    <div class="learning-thesis"><div class="eyebrow">The useful reframe</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.65rem;margin:.45rem 0 0">This looks less like a lack of direction than an integration load.</h3><p>You can focus deeply: the month-long study shows sustained question-setting, rule design, checking and revision. At the same time, many streams now produce more material than memory can comfortably hold. Your morning practice is the human control point: take the inputs one at a time, choose, act, and leave a retrievable trail.</p></div>
+    <div class="study-facts" aria-label="Study snapshot from the attached cover document">
+      <div class="study-fact"><strong>30 days</strong><span>17 Nov–16 Dec 2026 · live study window</span></div>
+      <div class="study-fact"><strong>416</strong><span>direct-plan growth equity schemes in the initial screen</span></div>
+      <div class="study-fact"><strong>15</strong><span>funds entered the observation watchlist</span></div>
+      <div class="study-fact"><strong>20 / 18</strong><span>daily reports / full scoring runs recorded in the cover</span></div>
+    </div>
+  </div>
+
+  <div class="open-gate"><b>Scope:</b> The study snapshot and lessons below are distilled from the attached draft cover document, prepared 16 Dec 2026. They describe how that study was designed and what it found—not universal investment rules, a current fund ranking, or a recommendation to invest. The cover states that no trade was made because of the study.</div>
+
+  <div class="section-head" style="margin:1.7rem 0 .9rem"><div><div class="level-label">A · Lessons earned by the research</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.6rem;margin:.35rem 0 0">What the four-week study is teaching you</h3></div><p>Preserve the method lessons separately from any fund-specific result, so future-you can reuse the reasoning without mistaking a past screen for today's answer.</p></div>
+  <div class="learning-grid">
+    <article class="learning-card"><span class="lesson-kicker">Decision boundary</span><h3>A sieve narrows; it does not choose.</h3><p>The study's output is a short list for deeper human review, not a shopping list. This boundary protects the difference between research and a personal decision.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Before the result</span><h3>Write the test before seeing the answer.</h3><p>Pre-set rules, a fixed observation clock and a change log reduce the temptation to move the goalposts for a favourite. Change a rule only with a reason, a test and a recorded decision.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Risk and reward</span><h3>Upside without survival is incomplete.</h3><p>The study joined the search for unusually strong winning periods to a survival gate. Its transferable question is: “What could invalidate the attractive result, and could the person responsible live through that path?”</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Attribution</span><h3>Ask: whose record is this?</h3><p>A long fund history may span different managers. The cover treats current-manager history as distinct evidence and lowers confidence when the current record is short or untested.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Measurement</span><h3>Thin margins deserve a buffer and a label.</h3><p>Numbers near a threshold can wobble. In this study, small buffers and an “on the line” label helped avoid pretending a hairline difference was a firm conclusion.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Sources</span><h3>Go to the source closest to the fact.</h3><p>The cover reports that primary documents—especially official NAV data and fund-house factsheets—resolved many errors found in secondary summaries. Record the source and its as-of date with the claim.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Confidence</span><h3>Uncertainty is part of the finding.</h3><p>No fund reached High confidence during the study. Manager tenure, concentration, governance and missing stress history mattered; a useful report states what is not yet known.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Governance</span><h3>Strong numbers do not cancel a governance concern.</h3><p>The study kept certain funds on hold despite attractive quantitative signals. A decision system needs explicit pause conditions, not just a score.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Time horizon</span><h3>Do not confuse activity with validation.</h3><p>A month of disciplined work can validate a process, not a three-year investment outcome. The cover names one- and three-year forward checks as the later test.</p></article>
+  </div>
+
+  <div class="section-head" style="margin:1.8rem 0 .9rem"><div><div class="level-label">B · Principles for your wider work</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.6rem;margin:.35rem 0 0">Rules worth carrying across domains</h3></div><p>These are process rules, not commands. They apply to research, farming, capital, client work and building tools.</p></div>
+  <div class="learning-grid">
+    <article class="learning-card"><span class="lesson-kicker">Attention</span><h3>Inputs are not automatically assignments.</h3><p>A morning brief, dispatch, research report or auspicious time slot is an input. You decide whether it becomes an action, a note, a question or something to park.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Focus</span><h3>One thing at a time is not one thing forever.</h3><p>You can have many interests and responsibilities; the discipline is to handle the next one consciously rather than letting all of them demand action at once.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Judgment</span><h3>Bring options to the human decision-maker.</h3><p>Agents can gather, compare, draft, calculate and publish. You retain the question, judgment call and final approval—especially for consequential decisions.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Evidence</span><h3>Keep fact, interpretation and choice distinct.</h3><p>Record what was observed; then what you think it means; then what you chose. That makes it easier to revisit a conclusion without rewriting the evidence.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Experiments</span><h3>A small test needs a boundary.</h3><p>For a farm, product or workflow experiment, name the question, time/budget limit, success signal, stop condition and review date before it grows into another open loop.</p></article>
+    <article class="learning-card"><span class="lesson-kicker">Memory</span><h3>Append; do not overwrite.</h3><p>Preserve dated provenance: what changed, the prompt, relevant tool/source and context. Add new history at the top of an existing comment block; leave older stamps intact.</p></article>
+  </div>
+
+  <div class="section-head" style="margin:1.8rem 0 .9rem"><div><div class="level-label">C · The daily system you run</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.6rem;margin:.35rem 0 0">Many helpers; one conscious operator</h3></div><p>Your process is not “on auto” yet—and it does not need to be. The current design is assisted preparation followed by your deliberate attention.</p></div>
+  <div class="attention-path" aria-label="Daily information-to-action cycle">
+    <div class="attention-step"><b>Receive</b><span>Morning brief, interest dispatch, agent research, published reports and Choghadiya timing.</span></div>
+    <div class="attention-step"><b>Attend</b><span>Review each stream in turn; notice what actually matters today.</span></div>
+    <div class="attention-step"><b>Choose</b><span>Select a priority, decision or question; assign a suitable clean slot.</span></div>
+    <div class="attention-step"><b>Act</b><span>Do the human task; ask agents or tools for bounded support where useful.</span></div>
+    <div class="attention-step"><b>Close the loop</b><span>Record what happened, where it lives and what future-you should pick up next.</span></div>
+  </div>
+  <div class="os-band"><h3>A simple operating sequence</h3><p>The agents help prepare the day; they do not replace the moment of orientation. Let a briefing inform your choice, not silently make it for you.</p><div class="os-sequence"><span>Inputs</span><i aria-hidden="true">→</i><span>One-at-a-time review</span><i aria-hidden="true">→</i><span>Your choice</span><i aria-hidden="true">→</i><span>Time slot</span><i aria-hidden="true">→</i><span>Action + record</span></div></div>
+
+  <div class="section-head" style="margin:1.8rem 0 .9rem"><div><div class="level-label">D · Morning re-entry</div><h3 style="font-family:&#39;Fraunces&#39;,serif;font-size:1.6rem;margin:.35rem 0 0">A short reset when the streams feel too many</h3></div><p>Use this as a handrail, not a performance test. Missing a morning does not erase the system; begin again at the next moment you can give it.</p></div>
+  <div class="return-card"><h3>Read this to recover the thread</h3><ul>
+    <li>I do not have to process every input at once. I can meet this one, then the next.</li>
+    <li>The work has a common thread: notice, understand, make useful, and steward what matters.</li>
+    <li>Briefs and reports are evidence to consider—not a measure of my worth and not automatic orders.</li>
+    <li>For this morning, what is the one decision or action that most deserves my attention?</li>
+    <li>What will I deliberately park, and where will I record that it is parked?</li>
+    <li>At the end, leave a dated breadcrumb so future-me can resume without rebuilding the whole context.</li>
+  </ul></div>
+
+  <div class="provenance-note"><h3 style="margin-bottom:.25rem">Capture the next learning without losing its origin</h3><p>Use the exact convention you established. Replace the placeholders, add the new stamp at the top of the existing comment block, and keep every older line.</p><pre>&lt;!--
+[YYYY-MM-DD] Added / revised: [what changed]. Prompt: "[the request that led to it]". Context/tools: [source, agent or software used; relevant date or decision].
+[older dated stamp remains exactly as it was]
+--&gt;</pre></div>
+  <p class="source-line">Study-source note: distilled from the attached “Rare Big Years, No Knock-out” draft cover document for the 17 Nov–16 Dec 2026 study. That cover identifies the work as research, not advice, and itself as a draft for review prepared 16 Dec 2026. Study hub named in the document: <a href="https://mf.vipulanand.in/" target="_blank" rel="noopener">mf.vipulanand.in</a>.</p>
+</div>
+</section>
+
+<section id="guardrails" aria-labelledby="guardrails-title">
+<div class="wrap">
+  <div class="section-head"><div><div class="level-label">Decision safeguards</div><h2 id="guardrails-title">What this map does not decide</h2></div><p>Some forks carry legal, family, financial or livelihood consequences. Slow down where the choice is hard to reverse.</p></div>
+  <div class="guardrails">
+    <div class="guardrail"><b>Land facts first</b>Confirm parcel area, title, use, ownership and family understanding before sale, lease or conversion.</div>
+    <div class="guardrail"><b>Capital rules before products</b>Separate pools and clarify purpose; refresh research and get qualified professional review where needed.</div>
+    <div class="guardrail"><b>Experiments need limits</b>One live farm or product test at a time, with a budget, duration, evidence threshold and stop/review point.</div>
+  </div>
+</div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><div><b>Choice maps · a working personal compass</b><br>Prepared from the context you have shared; update the choices as life and evidence change.</div><div class="no-print"><button class="reset" id="clearLocal" type="button">Clear this device’s saved map notes</button></div><div id="saveNotice" aria-live="polite">Selections and notes are stored locally in this browser.</div></div></footer>
+<script>
+(function(){
+  const STORE='vipul-choice-maps-v1';
+  const fields=[...document.querySelectorAll('[data-save]')];
+  function read(){try{return JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){return {}}}
+  let data=read();
+  fields.forEach(el=>{if(Object.prototype.hasOwnProperty.call(data,el.dataset.save)) el.value=data[el.dataset.save];
+    el.addEventListener('input',()=>{data[el.dataset.save]=el.value;try{localStorage.setItem(STORE,JSON.stringify(data));document.getElementById('saveNotice').textContent='Saved locally just now.'}catch(e){document.getElementById('saveNotice').textContent='Local saving is unavailable in this browser.'}});
+  });
+  const buttons=[...document.querySelectorAll('[data-filter]')], cards=[...document.querySelectorAll('.map-card')];
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{const filter=btn.dataset.filter;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));cards.forEach(card=>{card.hidden=filter!=='all'&&!card.dataset.domain.split(' ').includes(filter)});}));
+  document.getElementById('clearLocal').addEventListener('click',()=>{if(confirm('Clear all saved choices and notes on this device?')){localStorage.removeItem(STORE);fields.forEach(el=>el.value='');data={};document.getElementById('saveNotice').textContent='Local notes cleared.';}});
+})();
+</script>
+</body>
+</html>
